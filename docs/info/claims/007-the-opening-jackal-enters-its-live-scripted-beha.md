@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-13
 tags: bosses,scripting,combat
-depends: src/engine/script.cpp#Dispatch, src/engine/script.h#motion_duration, src/engine/world.cpp#TickLookTargets, src/engine/world.cpp#TickScriptMoves, src/host/main.cpp#resolveMotionDuration, tools/verify.sh
+depends: src/engine/script.cpp#Dispatch, src/engine/script.h#motion_duration, src/engine/world.cpp#TickLookTargets, src/engine/world.cpp#TickScriptMoves, src/host/main.cpp#resolveMotionDuration, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:33
 ---

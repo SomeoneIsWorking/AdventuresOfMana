@@ -4,7 +4,7 @@ kind: claim
 status: falsified
 created: 2026-08-14
 tags: renderer,snapshot,camera
-depends: src/host/render_camera.cpp#CameraTracker::Update, src/host/render_snapshot.cpp#RenderSnapshot::Add, src/host/main.cpp, tools/verify.sh
+depends: src/host/render_camera.cpp#CameraTracker::Update, src/host/render_snapshot.cpp#RenderSnapshot::Add, src/host/main.cpp, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:04:26
 falsified_on: 2026-08-14

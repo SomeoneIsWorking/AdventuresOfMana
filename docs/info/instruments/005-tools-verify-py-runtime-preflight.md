@@ -7,7 +7,7 @@ created: 2026-08-13
 
 ## Instrument
 
-tools/verify.sh runtime preflight
+tools/verify.py runtime preflight
 
 ## Validated by
 

@@ -1,12 +1,10 @@
 # Renderer architecture
 
-## Reference and target
+## Target and boundaries
 
-The Dusklight checkout identified by the machine-global port guide is the
-structure and UI ownership reference for this port. Its useful pattern is a small host composition point
-with separate presentation, graphics, settings, input, audio, save, diagnostic,
-and UI owners. Adventures of Mana uses SDL3 GPU directly; it follows those
-boundaries without copying Dusklight's backend or platform-specific code.
+Adventures of Mana owns a small host composition point with separate presentation, graphics,
+settings, input, audio, save, diagnostic, and UI responsibilities. It uses SDL3 GPU directly and
+does not inherit another title's backend or platform-specific code.
 
 SDL3 GPU is the shipping game and title renderer. GLES2 remains linked only for
 the explicit single-model inspection tool. It is not initialized by the default
@@ -79,9 +77,11 @@ a window.
 
 `./run.sh` builds and launches the current game target with no hidden backend or
 mode flag. It refuses an unconfigured build and names a missing shipping archive
-before launch. `tools/verify.sh` is the normal gate. It regenerates all 33 shader
+before launch. `tools/verify.py` is the normal gate. It regenerates all 33 shader
 artifacts, checks the exact 9,886-member corpus, runs focused renderer controls,
 captures the live SDL3 scene/title paths, and drives the unchanged shipping Lua
-scripts through the continuous story suite. Recurring cleanup is centralized in
-`tools/clean_verify_outputs.sh`; sessions and the verifier do not issue ad-hoc
-cleanup commands.
+scripts through the continuous story suite. The gate is split into rendering,
+gameplay, asset/RE, and shared process modules under `tools/verification/`.
+Recurring cleanup remains centralized in `tools/clean_verify_outputs.sh` while
+that existing shell-tool debt awaits migration; sessions and the verifier do not
+issue ad-hoc cleanup commands.

@@ -1,8 +1,8 @@
 # Project architecture rules
 
-The structure and UI reference for this port is the Dusklight checkout identified by the machine-global port guide. Follow its ownership
-pattern: a small host entry point that composes cohesive configuration, presentation, input, audio,
-save, diagnostic, and UI modules. Do not copy platform-specific implementation mechanically.
+This project owns its architecture. Keep the host entry point as a small composition boundary for
+cohesive configuration, presentation, input, audio, save, diagnostic, and UI modules. Do not import
+another game's structure or platform-specific implementation mechanically.
 
 Applied renderer ownership: `gpu_runtime_renderer` owns the shipping SDL3 GPU
 device and optional presentation; `gpu_frame_renderer` composes immutable scene,

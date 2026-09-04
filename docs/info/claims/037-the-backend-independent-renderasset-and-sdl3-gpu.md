@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: renderer,sdl3,gpu,assets,headless
-depends: src/host/render_asset.cpp#LoadRenderAsset, src/host/gpu_asset.cpp#Asset::Asset, src/tools/gpu_asset_selftest.cpp#RunAssetPipelineSelfTest, tools/verify.sh
+depends: src/host/render_asset.cpp#LoadRenderAsset, src/host/gpu_asset.cpp#Asset::Asset, src/tools/gpu_asset_selftest.cpp#RunAssetPipelineSelfTest, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

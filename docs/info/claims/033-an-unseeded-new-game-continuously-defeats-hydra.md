@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: progression,hydra,kett,verification
-depends: src/host/story_driver.cpp#StoryDriver::Target, src/host/story_driver.cpp#StoryDriver::EquipAcquiredSubItem, src/host/render.cpp#ActorModelName, src/host/main.cpp#main, tools/verify.sh
+depends: src/host/story_driver.cpp#StoryDriver::Target, src/host/story_driver.cpp#StoryDriver::EquipAcquiredSubItem, src/host/render.cpp#ActorModelName, src/host/main.cpp#main, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

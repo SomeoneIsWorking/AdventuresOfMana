@@ -593,7 +593,7 @@ amount of UI work changes that.
 
 Three sibling tables ship next to each room's `.smdl`/`.scol`. All three layouts
 come from the engine's own loaders in `libmcfandroid.so`, not from pattern
-matching the bytes. Parser: `tools/asset/roomdata.py` (in `tools/verify.sh`).
+matching the bytes. Parser: `tools/asset/roomdata.py` (run by `tools/verify.py`).
 
 ### `.odt` — map objects, `ModeGame::ObjFileLoad(char*, float, float)` @ `0x2e6904`
 

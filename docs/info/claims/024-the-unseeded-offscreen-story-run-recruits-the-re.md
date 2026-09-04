@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: progression,event-box,tooling
-depends: src/host/main.cpp, src/engine/script.cpp, src/engine/script.h, tools/verify.sh
+depends: src/host/main.cpp, src/engine/script.cpp, src/engine/script.h, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:34
 ---

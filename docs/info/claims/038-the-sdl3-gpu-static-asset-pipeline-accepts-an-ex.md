@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: renderer,sdl3,gpu,depth,blending
-depends: src/host/gpu_device.cpp#Device::RenderAndReadback, src/host/gpu_asset_pipeline.cpp#AssetPipeline::Draw, src/tools/gpu_asset_selftest.cpp#RunAssetPipelineSelfTest, tools/verify.sh
+depends: src/host/gpu_device.cpp#Device::RenderAndReadback, src/host/gpu_asset_pipeline.cpp#AssetPipeline::Draw, src/tools/gpu_asset_selftest.cpp#RunAssetPipelineSelfTest, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

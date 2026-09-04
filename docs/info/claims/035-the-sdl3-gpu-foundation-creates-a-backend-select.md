@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: renderer,sdl3,gpu,tooling
-depends: src/host/gpu_device.cpp#Device::ClearAndReadback, src/host/gpu_device.cpp#Device::RenderAndReadback, tools/verify.sh
+depends: src/host/gpu_device.cpp#Device::ClearAndReadback, src/host/gpu_device.cpp#Device::RenderAndReadback, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

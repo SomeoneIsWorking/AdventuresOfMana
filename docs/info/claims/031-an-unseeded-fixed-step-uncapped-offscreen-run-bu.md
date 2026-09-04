@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags:
-depends: src/host/story_driver.cpp, src/host/interaction.cpp, src/host/navigation.cpp, src/host/main.cpp, src/engine/event_box.cpp, src/engine/script.cpp, tools/verify.sh
+depends: src/host/story_driver.cpp, src/host/interaction.cpp, src/host/navigation.cpp, src/host/main.cpp, src/engine/event_box.cpp, src/engine/script.cpp, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

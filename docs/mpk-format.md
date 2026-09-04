@@ -70,7 +70,7 @@ For targeted inspection, `mpk.py -e <exact/archive/path> -o <directory>` scans
 the validated directory but inflates only the named payload. It reports the
 number of directory entries scanned and refuses both zero matches and ambiguous
 duplicate matches; an absent entry therefore cannot masquerade as an empty
-successful extraction. `tools/verify.sh` extracts the opening room script,
+successful extraction. `tools/verify.py` extracts the opening room script,
 byte-compares it with the full-corpus copy, and also exercises the missing-name
 failure path.
 
