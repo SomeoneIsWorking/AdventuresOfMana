@@ -4,7 +4,7 @@ kind: claim
 status: falsified
 created: 2026-08-14
 tags: progression tooling windowless audio
-depends: src/host/main.cpp, tools/verify.sh
+depends: src/host/main.cpp, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 03:24:07
 falsified_on: 2026-08-14

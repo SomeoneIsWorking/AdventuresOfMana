@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: progression,tooling,windowless,audio
-depends: src/host/main.cpp#main, src/mcf/assets.cpp#Inventory::Add, src/mcf/mcf.h, src/engine/item_uses.inc, tools/asset/item_table.py, tools/verify.sh
+depends: src/host/main.cpp#main, src/mcf/assets.cpp#Inventory::Add, src/mcf/mcf.h, src/engine/item_uses.inc, tools/asset/item_table.py, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:34
 ---

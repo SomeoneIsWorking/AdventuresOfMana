@@ -33,7 +33,8 @@ More precisely:
 - **Room transitions** — event boxes run their handlers, `mapjump` loads the
   destination.
 
-`docs/codemap.md` carries an honest per-subsystem status, and
+`docs/project-state.md` carries the feature-by-feature verified, partial, and missing inventory;
+`docs/codemap.md` maps subsystem ownership; and
 `docs/re-frontier.md` splits everything into what was read out of the shipping
 binary, what the port had to choose for itself, and what is simply missing —
 along with every claim this project has had to retract.
@@ -73,12 +74,13 @@ Needs a C++20 compiler, SDL3, and libvorbisfile. Lua and
 ## Verify
 
 ```sh
-./tools/verify.sh
+uv run --frozen python tools/verify.py
 ```
 
-Runs every asset parser over the whole 9886-file corpus, plus the combat, audio
-and text self-tests and a headless census that loads all 993 rooms. It **refuses
+Runs every asset parser over the whole 9886-file corpus, plus the combat and
+text self-tests and a headless census that loads all 993 rooms. It **refuses
 to run** if the corpus is missing rather than printing "0 failures" over 0 files.
+The gate is implemented as cohesive Python modules under `tools/verification/`.
 
 Each self-test is checked against both classes — cases that must pass and cases
 that must fail — because a check that cannot say "no" is not a check.

@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: renderer,sdl3,gpu,shaders,tooling
-depends: src/host/gpu_shader.cpp#CreateShader, src/host/gpu_pipeline.cpp#SolidPipeline::DrawAndReadback, tools/compile_shaders.sh, tools/embed_shader_pack.py, tools/verify.sh
+depends: src/host/gpu_shader.cpp#CreateShader, src/host/gpu_pipeline.cpp#SolidPipeline::DrawAndReadback, tools/compile_shaders.sh, tools/embed_shader_pack.py, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

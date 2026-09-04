@@ -16,17 +16,24 @@ include(FetchContent)
 # the shipping scripts are written against that version.
 FetchContent_Declare(lua53
   URL https://www.lua.org/ftp/lua-5.3.6.tar.gz
+  URL_HASH SHA256=fc5fd69bb8736323f026672b1b7235da613d7177e72558893a0bdcd320466d60
   DOWNLOAD_EXTRACT_TIMESTAMP TRUE)
 FetchContent_MakeAvailable(lua53)
 file(GLOB LUA_SRC ${lua53_SOURCE_DIR}/src/*.c)
 list(REMOVE_ITEM LUA_SRC ${lua53_SOURCE_DIR}/src/lua.c ${lua53_SOURCE_DIR}/src/luac.c)
 add_library(lua STATIC ${LUA_SRC})
 target_include_directories(lua PUBLIC ${lua53_SOURCE_DIR}/src)
-target_compile_definitions(lua PRIVATE LUA_USE_LINUX)
+if(WIN32)
+  target_compile_definitions(lua PRIVATE LUA_USE_WINDOWS)
+elseif(APPLE)
+  target_compile_definitions(lua PRIVATE LUA_USE_MACOSX)
+elseif(UNIX)
+  target_compile_definitions(lua PRIVATE LUA_USE_LINUX)
+endif()
 
 FetchContent_Declare(lucent
   GIT_REPOSITORY https://github.com/SomeoneIsWorking/lucent
-  GIT_TAG main)
+  GIT_TAG f1101923eee7451c5d5aa25a25d68bfb4ae874b1)
 FetchContent_MakeAvailable(lucent)
 
 add_library(mcf STATIC

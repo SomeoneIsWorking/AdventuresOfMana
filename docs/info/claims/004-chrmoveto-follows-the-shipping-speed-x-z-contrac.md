@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-13
 tags:
-depends: src/engine/world.h#Actor, src/engine/world.cpp#World::TickScriptMoves, src/engine/script.cpp#Dispatch, src/host/main.cpp#main, tools/verify.sh
+depends: src/engine/world.h#Actor, src/engine/world.cpp#World::TickScriptMoves, src/engine/script.cpp#Dispatch, src/host/main.cpp#main, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:33
 ---

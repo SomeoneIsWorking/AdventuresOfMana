@@ -4,7 +4,7 @@ kind: claim
 status: falsified
 created: 2026-08-14
 tags: progression,hydra,door
-depends: src/host/main.cpp, src/mcf/assets.cpp, tools/verify.sh
+depends: src/host/main.cpp, src/mcf/assets.cpp, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 07:51:12
 falsified_on: 2026-08-14

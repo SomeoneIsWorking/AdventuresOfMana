@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-13
 tags:
-depends: src/host/main.cpp#main, src/engine/script.cpp#Script::ResumeCoroutines, tools/verify.sh
+depends: src/host/main.cpp#main, src/engine/script.cpp#Script::ResumeCoroutines, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:33
 ---

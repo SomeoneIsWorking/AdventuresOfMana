@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-13
 tags: animation,scripting,bosses
-depends: src/engine/world.h#Actor, src/engine/world.cpp#TickMotions, src/engine/script.cpp#IsChrMotionFinish, src/host/main.cpp#missing_actor_models, tools/verify.sh
+depends: src/engine/world.h#Actor, src/engine/world.cpp#TickMotions, src/engine/script.cpp#IsChrMotionFinish, src/host/main.cpp#missing_actor_models, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:33
 ---

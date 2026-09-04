@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: renderer,sdl3,skinning
-depends: src/host/render_pose.cpp#BuildJointPalette, src/host/gpu_asset_pipeline.cpp#AssetPipeline::Draw, shaders/src/skinned.vert.hlsl#main, src/tools/gpu_asset_selftest.cpp#RunAssetPipelineSelfTest, tools/verify.sh
+depends: src/host/render_pose.cpp#BuildJointPalette, src/host/gpu_asset_pipeline.cpp#AssetPipeline::Draw, shaders/src/skinned.vert.hlsl#main, src/tools/gpu_asset_selftest.cpp#RunAssetPipelineSelfTest, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:35
 ---

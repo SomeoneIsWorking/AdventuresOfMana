@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: progression,inventory,tooling
-depends: src/engine/script.cpp, src/host/main.cpp, tools/verify.sh
+depends: src/engine/script.cpp, src/host/main.cpp, tools/verify.py
 reconfirmed: 2026-08-14
 verified_at: 2026-08-14 15:27:34
 ---

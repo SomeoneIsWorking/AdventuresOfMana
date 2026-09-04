@@ -4,7 +4,7 @@ kind: claim
 status: holds
 created: 2026-08-14
 tags: renderer,sdl3,tooling
-depends: src/host/main.cpp#main, src/host/gpu_runtime_renderer.cpp#RuntimeRenderer, src/host/gpu_frame_renderer.cpp#FrameRenderer, tools/verify.sh, run.sh
+depends: src/host/main.cpp#main, src/host/gpu_runtime_renderer.cpp#RuntimeRenderer, src/host/gpu_frame_renderer.cpp#FrameRenderer, tools/verify.py, run.sh
 ---
 
 ## Claim

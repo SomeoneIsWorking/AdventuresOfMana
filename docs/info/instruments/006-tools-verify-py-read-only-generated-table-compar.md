@@ -7,7 +7,7 @@ created: 2026-08-13
 
 ## Instrument
 
-tools/verify.sh read-only generated-table comparison
+tools/verify.py read-only generated-table comparison
 
 ## Validated by
 
