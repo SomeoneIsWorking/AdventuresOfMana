@@ -101,3 +101,9 @@ This repository contains only original code and notes about file formats. It
 ships no code, art, audio, text or data from the game, and it will not run
 without a copy you own. Interoperability reverse engineering; not affiliated with
 or endorsed by Square Enix.
+
+## Licence
+
+The code and the documentation in this repository, `docs/` included, are under the
+[MIT licence](LICENSE). It covers only what is in this repository, not the game or its
+assets.
