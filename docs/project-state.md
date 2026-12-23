@@ -10,8 +10,8 @@ with native host code while consuming the player's original game data and script
 
 ## Current focus
 
-Current focus: S013 — establish the first real asset-free hosted product build without overstating
-unsupported platforms.
+None: the project is abandoned (2026-12-23). A new port of this game would better start from the
+PS Vita version than from the Android one, though the two differ little.
 
 ## Capability inventory
 

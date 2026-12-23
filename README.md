@@ -1,5 +1,7 @@
 # Adventures of Mana — PC port
 
+**This project is abandoned.** The code and the format documentation stay available.
+
 A from-scratch PC port of *Adventures of Mana* (Square Enix, 2016 — the 3D remake
 of *Final Fantasy Adventure* / *聖剣伝説*), reimplemented in C++20 against the
 shipping Android build.
